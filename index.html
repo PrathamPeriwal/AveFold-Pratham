@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pratham Periwal, Software Engineer. Explore my stack, projects and contact details.">
+  <meta name="theme-color" content="#050608">
+  <title>Pratham Periwal · Software Engineer</title>
+  <script>
+    (() => {
+      let saved;
+      try { saved = localStorage.getItem('profile-theme'); } catch {}
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark'
+        ? saved : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a0f14'/%3E%3Ctext x='5' y='43' font-family='Arial,sans-serif' font-size='29' font-weight='bold' fill='%236ee0ff'%3EPP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5a8.5 8.5 0 1 0 12 12Z"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-3m12 5v-3.2c0-1 .1-1.5-.5-2.1 3.1-.4 6.3-1.5 6.3-7A5.5 5.5 0 0 0 19.3 5a5.1 5.1 0 0 0-.1-3.4s-1.1-.4-3.7 1.4a13 13 0 0 0-7 0C6 1.2 4.8 1.6 4.8 1.6A5.1 5.1 0 0 0 4.7 5a5.5 5.5 0 0 0-1.5 3.7c0 5.4 3.2 6.6 6.3 7-.5.5-.6 1.1-.6 2.1V21"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M5 9v11M5 4v.1M10 20V9m0 5c0-3 1.5-5 4.5-5 3 0 4.5 2 4.5 5v6"/></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18Z"/></symbol>
+    <symbol id="icon-document" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="icon-contact" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M5.5 17c.5-3 6.5-3 7 0m2-8h4m-4 4h4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-shell">
+    <svg class="ambient-art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g class="network-lines">
+        <path id="network-a" d="M80 110 330 65"/>
+        <path id="network-b" d="M590 150 850 75"/>
+        <path id="network-c" d="M1010 365 780 470"/>
+        <path id="network-d" d="M310 760 680 805"/>
+        <path d="M330 65 590 150 490 380 190 440 80 110
+                 M850 75 1110 145 1400 70 1530 300 1260 410 1010 365
+                 M780 470 490 380 M190 440 310 760
+                 M680 805 1040 740 1260 410 M850 75 780 470
+                 M1110 145 1010 365 M780 470 680 805"/>
+        <g class="network-nodes">
+          <circle cx="80" cy="110" r="4"/><circle cx="330" cy="65" r="3"/>
+          <circle cx="590" cy="150" r="4"/><circle cx="850" cy="75" r="3"/>
+          <circle cx="1110" cy="145" r="4"/><circle cx="1400" cy="70" r="3"/>
+          <circle cx="1530" cy="300" r="4"/><circle cx="1260" cy="410" r="3"/>
+          <circle cx="1010" cy="365" r="4"/><circle cx="780" cy="470" r="6"/>
+          <circle cx="490" cy="380" r="3"/><circle cx="190" cy="440" r="4"/>
+          <circle cx="310" cy="760" r="3"/><circle cx="680" cy="805" r="4"/>
+          <circle cx="1040" cy="740" r="3"/>
+        </g>
+        <circle class="leader-ring" cx="780" cy="470" r="13"/>
+        <g class="network-packets">
+          <circle r="3"><animateMotion dur="15s" repeatCount="indefinite"><mpath href="#network-a"/></animateMotion></circle>
+          <circle r="3"><animateMotion dur="17s" begin="-6s" repeatCount="indefinite"><mpath href="#network-b"/></animateMotion></circle>
+          <circle r="3"><animateMotion dur="16s" begin="-4s" repeatCount="indefinite"><mpath href="#network-c"/></animateMotion></circle>
+          <circle r="3"><animateMotion dur="20s" begin="-11s" repeatCount="indefinite"><mpath href="#network-d"/></animateMotion></circle>
+        </g>
+      </g>
+    </svg>
+    <header class="top-bar">
+      <div class="top-identity">
+        <span class="site-mark"><span class="mark-symbol" aria-hidden="true"></span>Personal profile</span>
+        <p class="availability desktop-status"><span class="status-dot" aria-hidden="true"></span>Open to SDE roles · Available immediately</p>
+      </div>
+      <div class="top-actions">
+        <button class="icon-button help-trigger" type="button" aria-label="Keyboard shortcuts" aria-haspopup="dialog">?</button>
+        <button class="theme-toggle icon-button" type="button" aria-label="Switch to light theme">
+          <svg class="icon theme-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+          <svg class="icon theme-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+      </div>
+    </header>
+    <main id="main" class="composition" tabindex="-1">
+      <section class="introduction" aria-label="Introduction">
+        <p class="eyebrow"><span aria-hidden="true"></span>Software Engineer</p>
+        <h1 class="display-name" aria-label="Pratham Periwal">
+          <span class="name-word" data-word="Pratham" aria-hidden="true"><span class="letter">P</span><span class="letter">r</span><span class="letter">a</span><span class="letter">t</span><span class="letter">h</span><span class="letter">a</span><span class="letter">m</span></span>
+          <span class="name-word" data-word="Periwal" aria-hidden="true"><span class="letter">P</span><span class="letter">e</span><span class="letter">r</span><span class="letter">i</span><span class="letter">w</span><span class="letter">a</span><span class="letter">l</span></span>
+        </h1>
+        <p class="intro-copy">I build full-stack apps and distributed backend systems with Go and more.</p>
+        <p class="availability mobile-status"><span class="status-dot" aria-hidden="true"></span>Open to SDE roles · Available immediately</p>
+        <div class="intro-actions">
+          <a class="action-button primary-button" href="Pratham_Periwal___Resume.pdf" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="#icon-document"/></svg>Resume
+          </a>
+          <button class="action-button copy-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-copy"/></svg>Copy email</button>
+          <button class="action-button save-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-contact"/></svg>Save contact</button>
+          <a class="email-link" href="mailto:prathamperiwal5@gmail.com" aria-label="Email Pratham">Email</a>
+        </div>
+        <section class="featured" aria-labelledby="featured-heading">
+          <h2 class="section-label" id="featured-heading">Featured work</h2>
+          <article class="project" data-project="ledgerly">
+            <button class="project-trigger" type="button" aria-expanded="false" aria-controls="detail-ledgerly">
+              <span><strong>Ledgerly</strong><span class="project-summary">AI finance platform with receipt scanning and smart budgets.</span></span>
+              <svg class="icon chevron" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="project-expand" id="detail-ledgerly" aria-hidden="true" inert><div class="project-inner"></div></div>
+          </article>
+          <article class="project" data-project="pacer">
+            <button class="project-trigger" type="button" aria-expanded="false" aria-controls="detail-pacer">
+              <span><strong>Pacer</strong><span class="project-summary">Distributed job scheduler in Go that survives crashes without losing work.</span></span>
+              <svg class="icon chevron" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </button>
+            <div class="project-expand" id="detail-pacer" aria-hidden="true" inert><div class="project-inner"></div></div>
+          </article>
+        </section>
+      </section>
+      <aside class="card-stage" aria-label="Profile details">
+        <div class="profile-card" data-profile-card>
+          <svg class="border-tracks" aria-hidden="true">
+            <rect class="border-trace" x="1" y="1" rx="7" ry="7" pathLength="100"/>
+          </svg>
+          <div class="card-header">
+            <span class="section-label">Profile / 001</span>
+            <span class="asterisk" aria-hidden="true">✳</span>
+          </div>
+          <div class="card-identity">
+            <div class="monogram-box" aria-hidden="true">PP</div>
+            <p>I build full-stack and applied AI tools that save time and solve problems.</p>
+          </div>
+          <section class="stack-section" aria-labelledby="stack-heading">
+            <h3 class="section-label" id="stack-heading">Stack</h3>
+            <div class="stack-list">
+              <button class="stack-row" type="button" data-skill="nextjs" aria-haspopup="dialog">
+                <span class="stack-index">01</span><strong>Next.js</strong><span class="used-in">Used in Ledgerly</span>
+                <svg class="icon chevron" aria-hidden="true"><use href="#icon-chevron"/></svg>
+              </button>
+              <button class="stack-row" type="button" data-skill="node-go" aria-haspopup="dialog">
+                <span class="stack-index">02</span><strong>Node.js &amp; Go</strong><span class="used-in">Used in Ledgerly · Pacer</span>
+                <svg class="icon chevron" aria-hidden="true"><use href="#icon-chevron"/></svg>
+              </button>
+              <button class="stack-row" type="button" data-skill="postgresql" aria-haspopup="dialog">
+                <span class="stack-index">03</span><strong>PostgreSQL</strong><span class="used-in">Used in Ledgerly · Pacer</span>
+                <svg class="icon chevron" aria-hidden="true"><use href="#icon-chevron"/></svg>
+              </button>
+            </div>
+          </section>
+          <section class="highlights" aria-labelledby="highlights-heading">
+            <h3 class="section-label" id="highlights-heading">Highlights</h3>
+            <ul>
+              <li>Secured 3rd place nationwide among 2,813 participants in Tech-A-Thon 4.0 National Hackathon.</li>
+              <li>Attained Knight on LeetCode (Max Rating: 2042) and Specialist on Codeforces (Max Rating: 1415).</li>
+            </ul>
+          </section>
+          <nav class="link-nodes" aria-label="Profile links">
+            <span class="wire-packet" aria-hidden="true"></span>
+            <a class="link-node" href="https://github.com/PrathamPeriwal" target="_blank" rel="noopener noreferrer" aria-label="GitHub, opens in a new tab">
+              <span class="node-icon"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg></span><span class="node-label">GitHub</span><span class="node-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <span class="link-wire" aria-hidden="true"></span>
+            <a class="link-node" href="https://www.linkedin.com/in/prathamperiwal/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn, opens in a new tab">
+              <span class="node-icon"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg></span><span class="node-label">LinkedIn</span><span class="node-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <span class="link-wire" aria-hidden="true"></span>
+            <a class="link-node" href="https://prathamperiwal.dev/" target="_blank" rel="noopener noreferrer" aria-label="Website, opens in a new tab">
+              <span class="node-icon"><svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg></span><span class="node-label">Website</span><span class="node-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </nav>
+          <section id="skill-drawer" class="skill-drawer" role="dialog" aria-modal="false" aria-labelledby="drawer-title" aria-hidden="true" inert>
+            <div class="drawer-header">
+              <div><p class="section-label drawer-context"></p><h2 id="drawer-title"></h2></div>
+              <button class="icon-button drawer-close" type="button" aria-label="Close skill details"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+            </div>
+            <div class="proof-tiles"></div>
+            <p class="drawer-note"></p>
+          </section>
+        </div>
+      </aside>
+    </main>
+</div>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog class="shortcut-dialog" aria-labelledby="shortcut-title">
+    <div class="drawer-header"><h2 id="shortcut-title">Keyboard shortcuts</h2>
+      <button class="icon-button help-close" type="button" aria-label="Close shortcuts"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </div>
+    <dl class="shortcut-list">
+      <div><dt><kbd>T</kbd></dt><dd>Switch theme</dd></div>
+      <div><dt><kbd>C</kbd></dt><dd>Copy email</dd></div>
+      <div><dt><kbd>1</kbd> <kbd>2</kbd></dt><dd>Open Ledgerly or Pacer</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>Show shortcuts</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Close open panel</dd></div>
+    </dl>
+  </dialog>
+</body>
+</html>
